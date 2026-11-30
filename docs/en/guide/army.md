@@ -1,9 +1,5 @@
 # Army overview and agent
 
-::: info About the screenshots
-These screenshots were captured in the Simplified Chinese UI. Any version watermark reflects the build at capture time; check the in-app About page and [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) for the current version.
-:::
-
 ErraticGopher calls the cross-project summary **Army overview**, and the in-project conversation workbench **Agent**. Use them together: prepare models and roles in System settings, then open a session in the project.
 
 ::: warning

@@ -1,14 +1,10 @@
 # 关于 ErraticGopher
 
-
-::: info 关于截图
-截图拍摄于简体中文界面。图中若出现版本水印，仅反映拍摄当时的构建，请以「关于」页和 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 为准。
-:::
 **ErraticGopher** 是面向授权渗透测试与攻防演练的集成化桌面 / Web 工具，由 **Gh0xE9（纵观熵辰实验室）** 开发。本手册依据我们在本地实际运行的公开 `_nolic` 发行包编写。当前版本请以「关于」页和 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 为准。
 
 它把资产发现、站点测绘、智能体作业和漏洞归档放在同一个应用里。数据按**项目**隔离，模块之间可以跳转。界面支持**简体中文 / English / 한국어**，可在「系统配置 → 外观与语言」中切换。
 
-![关于页：产品名、当前版本与 Build Gh0xE9（纵观熵辰实验室）。图中水印仅反映拍摄当时的构建。](/screenshots/28-about.png)
+![关于页：产品名、当前版本与 Build Gh0xE9（纵观熵辰实验室）。](/screenshots/28-about.png)
 
 ## 你将在界面里看到什么
 

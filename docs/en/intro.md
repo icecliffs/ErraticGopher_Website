@@ -1,14 +1,10 @@
 # About ErraticGopher
 
-::: info About the screenshots
-These screenshots were captured in the Simplified Chinese UI. Any version watermark reflects the build at capture time; check the in-app About page and [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) for the current version.
-:::
-
 **ErraticGopher** is an integrated desktop / web tool for authorized pentest and red-team work, built by **Gh0xE9 (Zongguan Entropy Lab)**. This manual is based on a public `_nolic` release package we ran locally. For the current version, use the About page and [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest).
 
 It keeps asset discovery, site mapping, agent work, and vulnerability archiving in one application. Data is isolated by **project**, and modules can jump to each other. The UI supports **Simplified Chinese / English / 한국어**, switched under System settings → Appearance & language.
 
-![About page: product name, current version, and Build Gh0xE9 (Zongguan Entropy Lab). Watermarks in the image reflect the build at capture time.](/screenshots/28-about.png)
+![About page: product name, current version, and Build Gh0xE9 (Zongguan Entropy Lab).](/screenshots/28-about.png)
 
 ## What you will see
 

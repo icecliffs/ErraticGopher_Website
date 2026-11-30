@@ -1,9 +1,5 @@
 # 空间扫描
 
-
-::: info 关于截图
-截图拍摄于简体中文界面。图中若出现版本水印，仅反映拍摄当时的构建，请以「关于」页和 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 为准。
-:::
 项目「空间扫描」用于在**书面授权的 IP、域名或网段**上做端口与服务识别。页面按 Tab 组织任务，可新建 Tab。
 
 表单分为：

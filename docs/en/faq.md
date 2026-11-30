@@ -14,7 +14,7 @@ Those names and older edition labels are outdated. Follow **ErraticGopher** and 
 
 ## Can I switch the UI to English or Korean?
 
-Yes. Open System settings → Appearance & language, then choose English or 한국어. The screenshots in this manual were captured in Simplified Chinese.
+Yes. Open System settings → Appearance & language, then choose English or 한국어.
 
 ## Why does the home page show 13789 fingerprints while total vulnerabilities is 0?
 

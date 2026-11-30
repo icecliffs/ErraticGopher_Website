@@ -1,9 +1,5 @@
 # 漏洞库
 
-
-::: info 关于截图
-截图拍摄于简体中文界面。图中若出现版本水印，仅反映拍摄当时的构建，请以「关于」页和 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 为准。
-:::
 全局「漏洞库」是本地知识库，用来检索你准备的 Markdown / HTML / PDF 文档，以及 Nuclei 模板。它和项目里的 [漏洞管理](/guide/vulnreports) 不是同一页：前者是资料索引，后者是当前项目的发现台账。
 
 打开页面时可在「漏洞文档」和「Nuclei 模板」之间切换，并按产品 / 系统或 CVE 等关键词搜索。未配置路径、未建立索引时，计数为 0，列表显示「暂无匹配的漏洞文档」。

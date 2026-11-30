@@ -100,7 +100,7 @@ hero:
 
 <h2 class="eg-section-title">Interface preview</h2>
 
-<p class="eg-section-sub">Screenshots come from a public release package we ran locally. They are 1920×1200 fullscreen and were captured in the Simplified Chinese UI. Any version watermark reflects the build at capture time; check About and GitHub Releases for the current version. No tasks were launched and no secrets were entered.</p>
+<p class="eg-section-sub">Screenshots come from a public release package we ran locally. They are 1920×1200 fullscreen. No tasks were launched and no secrets were entered.</p>
 
 ### Home and projects
 

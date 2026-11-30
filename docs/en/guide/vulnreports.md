@@ -1,9 +1,5 @@
 # Vulnerability management
 
-::: info About the screenshots
-These screenshots were captured in the Simplified Chinese UI. Any version watermark reflects the build at capture time; check the in-app About page and [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) for the current version.
-:::
-
 In-project Vulnerability management shows findings already archived for the current project. It is not the same as the global [Vulnerability library](/en/guide/vulnmanager).
 
 There are two views:

@@ -1,13 +1,9 @@
 # Quick start
 
-This chapter takes you from launch to a first project and a first look at the main UI. All screenshots come from a public release package we ran locally, in Simplified Chinese. Any version watermark reflects the build at capture time. The sample project is named `local-demo`.
+This chapter takes you from launch to a first project and a first look at the main UI. All screenshots come from a public release package we ran locally. The sample project is named `local-demo`.
 
 ::: warning Authorization scope
 Use later modules only on targets with written authorization. This page stays in the UI: it does not launch scans, crawls, or exploits, and it does not fill in any API key, cloud secret, or SSH credential.
-:::
-
-::: info About the screenshots
-These screenshots were captured in the Simplified Chinese UI. Check the in-app About page and [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) for the current version.
 :::
 
 ## 1. Start and open the UI
@@ -30,7 +26,7 @@ Open [http://127.0.0.1:8963/](http://127.0.0.1:8963/) in a browser. You will see
 - A desktop companion may appear in the lower right; it is not required to finish work
 - Footer: server mode, plus the current version as shown by the running build
 
-Change language and theme under [System settings → Appearance & language](/en/guide/settings#appearance-and-language). The screenshots in this manual use Simplified Chinese.
+Change language and theme under [System settings → Appearance & language](/en/guide/settings#appearance-and-language).
 
 ## 3. Create a project
 

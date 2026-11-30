@@ -1,9 +1,5 @@
 # 홈과 프로젝트
 
-::: info 스크린샷에 대해
-스크린샷은 중국어 간체 UI에서 촬영했습니다. 이미지의 버전 워터마크는 촬영 당시 빌드만 반영하므로, 현재 버전은 앱의 정보 페이지와 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest)를 확인하세요.
-:::
-
 프로젝트는 ErraticGopher의 기본 작업 단위입니다. 모듈 데이터는 현재 프로젝트에 속하며 다른 프로젝트로 새지 않습니다.
 
 ## 홈

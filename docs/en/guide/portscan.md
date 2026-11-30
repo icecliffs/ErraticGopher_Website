@@ -1,9 +1,5 @@
 # Port scan
 
-::: info About the screenshots
-These screenshots were captured in the Simplified Chinese UI. Any version watermark reflects the build at capture time; check the in-app About page and [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) for the current version.
-:::
-
 Project Port scan is for port and service identification on **IPs, domains, or ranges you have written authorization to test**. Tasks are organized in tabs; you can add a tab.
 
 The form has:

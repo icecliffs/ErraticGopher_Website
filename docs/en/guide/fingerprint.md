@@ -1,9 +1,5 @@
 # Fingerprints
 
-::: info About the screenshots
-These screenshots were captured in the Simplified Chinese UI. Any version watermark reflects the build at capture time; check the in-app About page and [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) for the current version.
-:::
-
 Global Fingerprint management maintains Web application / CMS fingerprints. The top of the page shows totals for all fingerprints, built-in rules, and custom rules. During our walkthrough the UI showed **13,789** built-in fingerprints and 0 custom ones — that count is the library size at capture time.
 
 There are three tabs: **Custom fingerprints**, **Built-in library**, and **Match test**.

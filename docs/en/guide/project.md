@@ -1,9 +1,5 @@
 # Home and projects
 
-::: info About the screenshots
-These screenshots were captured in the Simplified Chinese UI. Any version watermark reflects the build at capture time; check the in-app About page and [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) for the current version.
-:::
-
 A project is the basic workspace in ErraticGopher. Module data belongs to the current project and does not leak into others.
 
 ## Home

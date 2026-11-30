@@ -1,14 +1,10 @@
 # ErraticGopher 소개
 
-::: info 스크린샷에 대해
-스크린샷은 중국어 간체 UI에서 촬영했습니다. 이미지의 버전 워터마크는 촬영 당시 빌드만 반영하므로, 현재 버전은 앱의 정보 페이지와 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest)를 확인하세요.
-:::
-
 **ErraticGopher**는 승인된 침투 테스트와 레드팀 작업을 위한 통합 데스크톱 / 웹 도구이며, **Gh0xE9(종관엔트로피 연구소)** 가 개발합니다. 이 설명서는 로컬에서 실행한 공개 `_nolic` 배포 패키지를 기준으로 작성했습니다. 현재 버전은 정보 페이지와 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest)를 따르세요.
 
 자산 발견, 사이트 매핑, 에이전트 작업, 취약점 보관을 한 애플리케이션에 담습니다. 데이터는 **프로젝트** 단위로 격리되며 모듈끼리 이동할 수 있습니다. UI는 **중국어 간체 / English / 한국어**를 지원하며, 시스템 설정 → 모양과 언어에서 바꿉니다.
 
-![정보 페이지: 제품 이름, 현재 버전, Build Gh0xE9(종관엔트로피 연구소). 이미지 워터마크는 촬영 당시 빌드만 반영합니다.](/screenshots/28-about.png)
+![정보 페이지: 제품 이름, 현재 버전, Build Gh0xE9(종관엔트로피 연구소).](/screenshots/28-about.png)
 
 ## 인터페이스에서 보게 될 것
 

@@ -1,9 +1,5 @@
 # System settings
 
-::: info About the screenshots
-These screenshots were captured in the Simplified Chinese UI. Any version watermark reflects the build at capture time; check the in-app About page and [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) for the current version.
-:::
-
 Open System settings on the left. Groups are on the left, forms on the right: space mapping, LLM configuration, notifications, global proxy, agent, SSH hosts, MCP, Skills, tools, and appearance & language.
 
 Settings are written to `global.db` on this machine. None of the screenshots below contain real keys, tokens, or host passwords.
@@ -100,6 +96,6 @@ System tools and custom tools let you review or extend the tools the agent can c
 
 ## Appearance and language {#appearance-and-language}
 
-UI language can follow the system, or be set to Simplified Chinese, English, or Korean. Themes include options such as Clay, Cloud Macaron, and Minimal Console, and you can change the accent color. Screenshots in this manual use Simplified Chinese and a dark console style.
+UI language can follow the system, or be set to Simplified Chinese, English, or Korean. Themes include options such as Clay, Cloud Macaron, and Minimal Console, and you can change the accent color. Screenshots in this manual use a dark console style.
 
 ![Appearance and language](/screenshots/27-settings-appearance.png)

@@ -1,9 +1,5 @@
 # Execution environment
 
-::: info About the screenshots
-These screenshots were captured in the Simplified Chinese UI. Any version watermark reflects the build at capture time; check the in-app About page and [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) for the current version.
-:::
-
 Under [System settings → Agent → Execution environment](/en/guide/settings#agent) you can enable a Kali Docker toolbox or a WSL toolbox. Both are off by default. The help text says the agent only forwards some commands after you enable a toolbox.
 
 Isolation has three levels:

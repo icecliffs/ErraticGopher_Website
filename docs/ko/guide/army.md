@@ -1,9 +1,5 @@
 # 군단 개요와 에이전트
 
-::: info 스크린샷에 대해
-스크린샷은 중국어 간체 UI에서 촬영했습니다. 이미지의 버전 워터마크는 촬영 당시 빌드만 반영하므로, 현재 버전은 앱의 정보 페이지와 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest)를 확인하세요.
-:::
-
 ErraticGopher는 프로젝트 간 요약을 **군단 개요**, 프로젝트 안 대화 작업대를 **에이전트**라고 부릅니다. 시스템 설정에서 모델과 역할을 준비한 뒤, 프로젝트에서 세션을 엽니다.
 
 ::: warning
