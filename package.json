@@ -1,8 +1,8 @@
 {
   "name": "erraticgopher-docs",
-  "version": "1.0.0",
+  "version": "1.2.1",
   "private": true,
-  "description": "ErraticGopher 产品手册 — 红队全链路自动化攻击平台",
+  "description": "ErraticGopher NRX-1.2.1 产品手册：安装、界面与作业流程",
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
@@ -10,5 +10,10 @@
   },
   "devDependencies": {
     "vitepress": "^1.6.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
   }
 }

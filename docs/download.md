@@ -1,62 +1,65 @@
 # 下载与安装
 
-本章说明如何部署运行 ErraticGopher，以及首次运行可能涉及的可选资源。
+本章对应我们实际运行过的 **NRX-1.2.1** 公开 `_nolic` 发行包。
 
-## 运行环境
+## 获取发行包
 
-| 依赖 | 版本 | 说明 |
-|------|------|------|
-| Windows | 10 / 11 | WebView2 运行时系统自带，无需额外安装 |
-| 授权文件 | `license` | 与主程序同目录放置，见[软件授权](/license.html) |
+到 [GitHub Releases · NRX-1.2.1](https://github.com/Gh0xE9/ErraticGopher/releases/tag/NRX-1.2.1) 下载与你的系统匹配的 zip：
 
-ErraticGopher **开箱即用**：将发行包中的 `ErraticGopher.exe` 与 `license` 文件放在同一目录，双击运行即可，无需安装任何依赖。
+| 平台 | 文件 |
+|------|------|
+| Linux x86_64 | `ErraticGopher-NRX-1.2.1-linux-amd64_nolic.zip` |
+| macOS Apple Silicon | `ErraticGopher-NRX-1.2.1-macos-arm64_nolic.zip` |
+| Windows x86_64 | `ErraticGopher-NRX-1.2.1-windows-amd64_nolic.zip` |
 
-## 获取程序
+发行页同时提供 `SHA256SUMS.txt`，下载后建议核对校验和。
 
-正式发行包由 Gh0xE9 提供，包含：
+Linux 包解压后主要包含：
 
+```text
+ErraticGopher                 # 主程序
+browser/                      # 自带的 headless Chrome 运行时
+  chrome-headless-shell
+  ...
 ```
-发行包/
-├── ErraticGopher.exe     ← 主程序
-└── license               ← 授权文件（与主程序同目录）
+
+**本公开 `_nolic` 包不需要授权文件，启动后也没有登录页。** 打开浏览器即可进入界面。其他发行形态如有不同，以你拿到的包和关于页为准。
+
+## 启动（推荐只监听本机）
+
+```bash
+unzip ErraticGopher-NRX-1.2.1-linux-amd64_nolic.zip
+cd <解压目录>
+chmod +x ErraticGopher
+EG_WEB_ADDR=127.0.0.1:8963 ./ErraticGopher
 ```
 
-::: tip 未随附授权文件？
-首次启动时程序会在启动画面显示当前机器的**机器码**，点击「复制错误信息」并将其发送给 Gh0xE9，即可获取对应的 `license` 授权文件。详见[软件授权](/license.html)。
+浏览器访问 [http://127.0.0.1:8963/](http://127.0.0.1:8963/)。启动成功时，终端会打印监听地址，并提示当前是开放模式还是令牌模式。界面左下角显示「服务端模式」，右下角为 `vNRX-1.2.1`。
+
+Windows / macOS 同样解压后运行包内主程序，并用相同的环境变量控制监听地址。
+
+## 环境变量
+
+| 变量 | 说明 |
+|------|------|
+| `EG_WEB_ADDR` | 监听地址，例如 `127.0.0.1:8963`。不设置时默认 `0.0.0.0:8963`（所有网卡） |
+| `EG_WEB_TOKEN` | 可选访问令牌。不设置则为开放模式，无需登录 |
+
+::: danger 开放模式请不要暴露到公网
+默认既不校验身份、又可能监听所有网卡。能访问该端口的人可以在这台主机上发起操作。单机使用请设置 `EG_WEB_ADDR=127.0.0.1:8963`。若必须远程访问，请设置 `EG_WEB_TOKEN`，并用防火墙或反向代理限制来源。
 :::
 
 ## 数据目录
 
-数据默认保存在 `ErraticGopher.exe` 所在目录，也可通过环境变量 `ERRATICGOPHER_DATA_DIR` 指定：
+程序在**启动时的当前目录**写入数据，常见文件包括：
 
-```
-<数据目录>/
-├── global.db                  # 全局数据库（项目列表、配置、指纹库）
-├── projects/
-│   └── <项目ID>/
-│       ├── project.db         # 项目数据库（扫描结果、资产、漏洞）
-│       └── meta.json          # 项目元信息
-├── skills/                    # 军团技能文件
-├── browser/                   # Headless Chrome 运行时
-├── wxminiapp/                 # 微信小程序反编译输出
-├── qqminiapp/                 # QQ 小程序分析输出
-├── results/                   # 导出结果文件
-└── workspace/                 # 军团代码工作区
-```
+- `global.db` — 全局配置、项目列表、指纹与各类设置
+- 项目相关数据目录
+- `.web-static/` — 运行时展开的前端资源
+- `.eg-instance.lock` — 单实例锁
 
-::: tip 提示
-找不到扫描 / 项目数据时，注意数据在 **exe 启动目录**，而不是其他位置。
-:::
+请固定在同一个目录启动，否则会看起来像「项目消失了」。不要把存有密钥的数据目录提交到 Git 或发给无关人员。
 
-## 可选资源
+## 首次打开
 
-| 资源 | 说明 |
-|------|------|
-| **Docker Desktop** | 军团的内网攻击功能依赖 Kali 容器，自行安装即可，详见 [Kali Docker 工具箱](/advanced/docker.html) |
-| **CyberChef** | 数据处理模块的内嵌组件，是否预装取决于发行版本；如未包含，请与 Gh0xE9 联系 |
-| **军团浏览器** | 军团浏览器自动化所用的 Headless 运行时，如未预装，请与 Gh0xE9 联系 |
-
-## 下一步
-
-- [软件授权](/license.html) — 获取机器码并安装授权
-- [快速上手](/quickstart.html) — 创建第一个项目
+本发行包启动后直接进入首页，无需激活码或 license 文件。若窗口是空白页，先确认终端里打印的地址与端口是 `8963`，并检查是否被其他程序占用。更多情况见 [排障](/advanced/troubleshooting)。
