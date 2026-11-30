@@ -36,7 +36,7 @@ function ui(opts: {
   search?: DefaultTheme.LocalSearchOptions['translations']
 }): DefaultTheme.Config {
   return {
-    logo: '/logo.png',
+    logo: '/product-logo.png',
     nav: opts.nav,
     sidebar: opts.sidebar,
     search: {
@@ -202,7 +202,7 @@ export default defineConfig({
   appearance: true,
 
   head: [
-    ['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }],
+    ['link', { rel: 'icon', type: 'image/png', href: '/product-favicon.png' }],
     [
       'script',
       {},
@@ -215,7 +215,7 @@ export default defineConfig({
       'link',
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap'
+        href: 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap'
       }
     ]
   ],

@@ -17,7 +17,8 @@
   --eg-font-mono: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo,
     Consolas, 'PingFang SC', 'Microsoft YaHei', monospace;
   --eg-font-sans: 'IBM Plex Sans', Inter, system-ui, -apple-system, 'Segoe UI',
-    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC',
+    'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
 
   --vp-font-family-base: var(--eg-font-sans);
   --vp-font-family-mono: var(--eg-font-mono);

@@ -242,7 +242,7 @@ export function setupPageFX(): void {
           const num = el.querySelector<HTMLElement>('.eg-stat-num')
           if (num) animateCounter(num)
         }
-        if (el.classList.contains('eg-eyebrow')) scramble(el)
+        if (el.classList.contains('eg-eyebrow') && !el.closest('.eg-home')) scramble(el)
         io?.unobserve(el)
       }
     },
@@ -250,18 +250,28 @@ export function setupPageFX(): void {
   )
 
   const targets = document.querySelectorAll<HTMLElement>(
-    ['.eg-card', '.eg-stat', '.eg-step', '.eg-eyebrow', '.eg-section-title', '.eg-ticker'].join(
-      ','
-    )
+    [
+      '.eg-card',
+      '.eg-stat',
+      '.eg-step',
+      '.eg-eyebrow',
+      '.eg-section-title',
+      '.eg-ticker',
+      '.eg-fact',
+      '.eg-flow-step',
+      '.eg-shot',
+      '.eg-compliance'
+    ].join(',')
   )
   let i = 0
   targets.forEach((el) => {
+    if (el.closest('.eg-home')) return
     el.classList.add('fx')
     el.style.setProperty('--fx-d', `${Math.min(i++ % 8, 6) * 55}ms`)
     io?.observe(el)
   })
 
-  if (document.querySelector('.VPHero')) setupTyping()
+  if (document.querySelector('.VPHero') && !document.querySelector('.eg-home')) setupTyping()
 }
 
 export function setupGlobalFX(): void {
