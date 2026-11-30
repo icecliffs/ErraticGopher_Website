@@ -1,16 +1,16 @@
 # 下载与安装
 
-本章对应我们实际运行过的 **NRX-1.2.1** 公开 `_nolic` 发行包。
+本章对应我们实际运行过的公开 `_nolic` 发行包。具体版本以 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 和关于页为准。
 
 ## 获取发行包
 
-到 [GitHub Releases · NRX-1.2.1](https://github.com/Gh0xE9/ErraticGopher/releases/tag/NRX-1.2.1) 下载与你的系统匹配的 zip：
+到 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 下载**最新**发行包中与你的系统匹配的 zip。文件名通常形如 `ErraticGopher-<tag>-<platform>_nolic.zip`，`<tag>` 以 Releases 页面为准：
 
 | 平台 | 文件 |
 |------|------|
-| Linux x86_64 | `ErraticGopher-NRX-1.2.1-linux-amd64_nolic.zip` |
-| macOS Apple Silicon | `ErraticGopher-NRX-1.2.1-macos-arm64_nolic.zip` |
-| Windows x86_64 | `ErraticGopher-NRX-1.2.1-windows-amd64_nolic.zip` |
+| Linux x86_64 | `ErraticGopher-<tag>-linux-amd64_nolic.zip` |
+| macOS Apple Silicon | `ErraticGopher-<tag>-macos-arm64_nolic.zip` |
+| Windows x86_64 | `ErraticGopher-<tag>-windows-amd64_nolic.zip` |
 
 发行页同时提供 `SHA256SUMS.txt`，下载后建议核对校验和。
 
@@ -28,13 +28,13 @@ browser/                      # 自带的 headless Chrome 运行时
 ## 启动（推荐只监听本机）
 
 ```bash
-unzip ErraticGopher-NRX-1.2.1-linux-amd64_nolic.zip
+unzip ErraticGopher-<tag>-linux-amd64_nolic.zip
 cd <解压目录>
 chmod +x ErraticGopher
 EG_WEB_ADDR=127.0.0.1:8963 ./ErraticGopher
 ```
 
-浏览器访问 [http://127.0.0.1:8963/](http://127.0.0.1:8963/)。启动成功时，终端会打印监听地址，并提示当前是开放模式还是令牌模式。界面左下角显示「服务端模式」，右下角为 `vNRX-1.2.1`。
+浏览器访问 [http://127.0.0.1:8963/](http://127.0.0.1:8963/)。启动成功时，终端会打印监听地址，并提示当前是开放模式还是令牌模式。界面左下角显示「服务端模式」，右下角显示当前版本号。
 
 Windows / macOS 同样解压后运行包内主程序，并用相同的环境变量控制监听地址。
 

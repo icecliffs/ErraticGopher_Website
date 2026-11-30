@@ -4,7 +4,7 @@
 
 ## 授权前提
 
-ErraticGopher 是一款面向**授权安全测试与攻防演练**的集成化工具，由 **Gh0xE9（纵观熵辰实验室）** 发布。当前手册对应版本 **NRX-1.2.1**。
+ErraticGopher 是一款面向**授权安全测试与攻防演练**的集成化工具，由 **Gh0xE9（纵观熵辰实验室）** 发布。当前版本请以应用内「关于」页和 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 为准。
 
 使用本工具前，你**必须**确保：
 

@@ -1,5 +1,9 @@
 # 执行环境
 
+
+::: info 关于截图
+截图拍摄于简体中文界面。图中若出现版本水印，仅反映拍摄当时的构建，请以「关于」页和 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 为准。
+:::
 在 [系统配置 → 智能体 → 执行环境](/guide/settings#执行环境) 中，可以启用 Kali Docker 工具箱或 WSL 工具箱。默认都是关闭的。说明文字提示：只有启用后，智能体才会把部分命令转发到对应环境。
 
 执行隔离有三档：

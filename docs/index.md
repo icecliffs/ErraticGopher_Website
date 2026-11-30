@@ -4,7 +4,7 @@ layout: home
 hero:
   name: ErraticGopher
   text: 红队全链路自动化平台
-  tagline: NRX-1.2.1 · Gh0xE9（纵观熵辰实验室）。资产发现、站点测绘、智能体作业与报告归档，闭环在同一个应用里。
+  tagline: Gh0xE9（纵观熵辰实验室）。资产发现、站点测绘、智能体作业与报告归档，闭环在同一个应用里。当前版本见关于页与 GitHub Releases。
   image:
     src: /hero.svg
     alt: ErraticGopher
@@ -33,16 +33,16 @@ hero:
 
 <div class="eg-ticker" aria-hidden="true">
   <div class="eg-ticker-track">
-    <span>AUTHORIZED ACCESS ONLY<i>//</i>NRX-1.2.1<i>//</i>ASSET DISCOVERY<i>//</i>SPACE MAPPING<i>//</i>PROJECT WORKSPACE<i>//</i>AGENT WORKFLOW<i>//</i>REPORT ARCHIVE<i>//</i></span>
-    <span>AUTHORIZED ACCESS ONLY<i>//</i>NRX-1.2.1<i>//</i>ASSET DISCOVERY<i>//</i>SPACE MAPPING<i>//</i>PROJECT WORKSPACE<i>//</i>AGENT WORKFLOW<i>//</i>REPORT ARCHIVE<i>//</i></span>
+    <span>AUTHORIZED ACCESS ONLY<i>//</i>ERRATICGOPHER<i>//</i>ASSET DISCOVERY<i>//</i>SPACE MAPPING<i>//</i>PROJECT WORKSPACE<i>//</i>AGENT WORKFLOW<i>//</i>REPORT ARCHIVE<i>//</i></span>
+    <span>AUTHORIZED ACCESS ONLY<i>//</i>ERRATICGOPHER<i>//</i>ASSET DISCOVERY<i>//</i>SPACE MAPPING<i>//</i>PROJECT WORKSPACE<i>//</i>AGENT WORKFLOW<i>//</i>REPORT ARCHIVE<i>//</i></span>
   </div>
 </div>
 
 <div class="eg-stats">
 
 <div class="eg-stat">
-  <div class="eg-stat-num">NRX-1.2.1</div>
-  <div class="eg-stat-label">当前手册对应版本</div>
+  <div class="eg-stat-num">3</div>
+  <div class="eg-stat-label">界面语言 / 简体中文 · English · 한국어</div>
 </div>
 
 <div class="eg-stat">
@@ -100,7 +100,7 @@ hero:
 
 <h2 class="eg-section-title">界面预览</h2>
 
-<p class="eg-section-sub">以下截图均来自本地运行的 NRX-1.2.1，1920×1200 全屏，简体中文。走查时未对任何目标发起任务，也未填写密钥。</p>
+<p class="eg-section-sub">以下截图均来自本地运行的公开发行包，1920×1200 全屏，拍摄于简体中文界面。图中版本水印仅反映拍摄当时的构建，请以关于页和 GitHub Releases 为准。走查时未对任何目标发起任务，也未填写密钥。</p>
 
 ### 首页与项目
 
@@ -136,7 +136,7 @@ hero:
 
 <div class="eg-card">
   <div class="eg-card-title"><a href="/download">下载与安装</a></div>
-  <div class="eg-card-desc">解压 NRX-1.2.1 发行包，用 EG_WEB_ADDR 监听本机 8963 端口。</div>
+  <div class="eg-card-desc">解压最新发行包，用 EG_WEB_ADDR 监听本机 8963 端口。</div>
 </div>
 
 <div class="eg-card">

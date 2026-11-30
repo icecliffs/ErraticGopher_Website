@@ -1,5 +1,9 @@
 # 首页与项目
 
+
+::: info 关于截图
+截图拍摄于简体中文界面。图中若出现版本水印，仅反映拍摄当时的构建，请以「关于」页和 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 为准。
+:::
 项目是 ErraticGopher 的基本工作单元。模块数据都属于当前项目，彼此不会串到别的项目里。
 
 ## 首页

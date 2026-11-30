@@ -1,5 +1,9 @@
 # 漏洞管理
 
+
+::: info 关于截图
+截图拍摄于简体中文界面。图中若出现版本水印，仅反映拍摄当时的构建，请以「关于」页和 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 为准。
+:::
 项目内的「漏洞管理」用来查看当前项目已经归档的发现，和全局 [漏洞库](/guide/vulnmanager) 不同。
 
 页面有两个视图：

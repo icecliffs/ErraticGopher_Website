@@ -1,5 +1,9 @@
 # 军团总览与智能体
 
+
+::: info 关于截图
+截图拍摄于简体中文界面。图中若出现版本水印，仅反映拍摄当时的构建，请以「关于」页和 [GitHub Releases](https://github.com/Gh0xE9/ErraticGopher/releases/latest) 为准。
+:::
 ErraticGopher 把跨项目的汇总叫做「军团总览」，把单个项目里的对话作业台叫做「智能体」。两者配套使用：先在系统配置里准备模型与角色，再到项目里开会话。
 
 ::: warning

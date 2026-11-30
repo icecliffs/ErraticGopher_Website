@@ -1,8 +1,8 @@
 {
   "name": "erraticgopher-docs",
-  "version": "1.2.1",
+  "version": "1.0.0",
   "private": true,
-  "description": "ErraticGopher NRX-1.2.1 产品手册：安装、界面与作业流程",
+  "description": "ErraticGopher product site and user manual (install, UI, workflow)",
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
