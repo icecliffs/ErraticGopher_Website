@@ -1,0 +1,14 @@
+{
+  "name": "erraticgopher-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ErraticGopher 产品手册 — 红队全链路自动化攻击平台",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
