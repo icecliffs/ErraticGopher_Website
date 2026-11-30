@@ -158,7 +158,6 @@ onBeforeUnmount(() => {
     "
   >
     <div class="eg-session-bar">
-      <span class="eg-dots" aria-hidden="true"><i /><i /><i /></span>
       <span class="eg-session-title">{{ copy.title }}</span>
       <span class="eg-session-pill">{{ copy.auth }}</span>
     </div>

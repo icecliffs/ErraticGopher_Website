@@ -276,5 +276,4 @@ export function setupPageFX(): void {
 
 export function setupGlobalFX(): void {
   setupProgress()
-  setupAccentSwitcher()
 }

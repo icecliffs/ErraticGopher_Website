@@ -263,15 +263,10 @@ const t = computed(() => {
 <template>
   <div class="eg-home">
     <section class="eg-hero" aria-label="ErraticGopher">
-      <div class="eg-hero-bg" aria-hidden="true">
-        <span class="eg-hero-grid" />
-        <span class="eg-hero-glow eg-hero-glow-a" />
-        <span class="eg-hero-glow eg-hero-glow-b" />
-      </div>
       <div class="eg-hero-inner">
         <div class="eg-hero-copy">
           <div class="eg-hero-brand">
-            <img class="eg-hero-mark" :src="withBase('/product-logo.png')" :alt="t.logoAlt" width="56" height="56" />
+            <img class="eg-hero-mark" :src="withBase('/product-logo.png')" :alt="t.logoAlt" width="44" height="44" />
             <p class="eg-hero-kicker">{{ t.kicker }}</p>
           </div>
           <h1 class="eg-hero-title">{{ t.title }}</h1>

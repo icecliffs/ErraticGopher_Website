@@ -206,7 +206,7 @@ export default defineConfig({
     [
       'script',
       {},
-      "(function(){try{var m=location.hash.match(/accent=(\\w+)/);var a=m?m[1]:localStorage.getItem('eg-accent');if(a&&/^(crimson|cyan|green|violet|amber)$/.test(a))document.documentElement.dataset.accent=a}catch(e){}})()"
+      "(function(){try{document.documentElement.removeAttribute('data-accent')}catch(e){}})()"
     ],
     ['meta', { name: 'theme-color', content: '#0a0f1c' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
