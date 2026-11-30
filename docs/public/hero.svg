@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" font-family="'JetBrains Mono', Menlo, monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1524"/>
+      <stop offset="1" stop-color="#0a0f1c"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4d6d"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 外框 -->
+  <rect x="8" y="8" width="544" height="404" rx="18" fill="url(#bg)" stroke="#233048" stroke-width="1.5"/>
+
+  <!-- 扫描光带 -->
+  <rect x="9" y="60" width="542" height="90" fill="url(#scan)"/>
+
+  <!-- 标题栏 -->
+  <circle cx="38" cy="40" r="6" fill="#ff4d6d"/>
+  <circle cx="60" cy="40" r="6" fill="#fbbf24"/>
+  <circle cx="82" cy="40" r="6" fill="#34d399"/>
+  <text x="280" y="45" text-anchor="middle" font-size="12" fill="#5b6b85" letter-spacing="3">ERRATICGOPHER // SESSION</text>
+  <line x1="9" y1="62" x2="551" y2="62" stroke="#233048" stroke-width="1"/>
+
+  <!-- 终端内容 -->
+  <text x="34" y="96" font-size="13" fill="#34d399">$</text>
+  <text x="50" y="96" font-size="13" fill="#e6edf7">army deploy --target 10.1.5.0/24 --mode red</text>
+
+  <text x="34" y="126" font-size="12" fill="#5b6b85">[commander] 计划已批准 · 干将 ×4 并行作战</text>
+  <text x="34" y="150" font-size="12" fill="#5b6b85">[scout] port scan tcp/syn · top1000</text>
+  <text x="34" y="174" font-size="12" fill="#8496b0">  ├ 22/tcp ssh OpenSSH 8.9</text>
+  <text x="34" y="198" font-size="12" fill="#8496b0">  ├ 443/tcp https nginx/1.24 · <tspan fill="#22d3ee">致远 OA</tspan></text>
+  <text x="34" y="222" font-size="12" fill="#8496b0">  └ 8080/tcp http tomcat · <tspan fill="#fbbf24">若依</tspan></text>
+
+  <text x="34" y="250" font-size="12" fill="#5b6b85">[operand-02] 指纹命中 · 漏洞库检索</text>
+  <text x="34" y="274" font-size="12" fill="#ff4d6d">  └ CVE 匹配 ×3 · PoC 验证通过 · 已确认</text>
+
+  <!-- 证据行 -->
+  <rect x="30" y="292" width="500" height="34" rx="8" fill="#111a2c" stroke="#233048"/>
+  <text x="44" y="313" font-size="12" fill="#8496b0">evidence:</text>
+  <text x="118" y="313" font-size="12" fill="#22d3ee">screenshot_20260920.png</text>
+  <text x="342" y="313" font-size="12" fill="#22d3ee">req_res_443.har</text>
+
+  <!-- 进度 -->
+  <text x="34" y="356" font-size="12" fill="#5b6b85">coverage</text>
+  <rect x="120" y="346" width="330" height="10" rx="5" fill="#16203a"/>
+  <rect x="120" y="346" width="264" height="10" rx="5" fill="url(#bar)"/>
+  <text x="462" y="356" font-size="12" fill="#e6edf7">80%</text>
+
+  <text x="34" y="388" font-size="12" fill="#34d399">$</text>
+  <text x="50" y="388" font-size="13" fill="#e6edf7">report export --format pdf</text>
+  <rect x="418" y="376" width="10" height="14" fill="#ff4d6d">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
